@@ -337,8 +337,8 @@ html.js .reveal[data-delay="6"] { transition-delay: .48s; }
   width: 780px;
   height: 780px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 216, 77, .1);
-  box-shadow: 0 0 0 90px rgba(255, 216, 77, .03), 0 0 0 190px rgba(255, 216, 77, .02);
+  border: 1px solid rgba(255, 216, 77, .07);
+  box-shadow: 0 0 0 90px rgba(255, 216, 77, .018), 0 0 0 190px rgba(255, 216, 77, .012);
   pointer-events: none;
 }
 
@@ -423,6 +423,7 @@ html.js .reveal[data-delay="6"] { transition-delay: .48s; }
 }
 .hero-badge-note { font-size: .92rem; color: #9FB4D5; font-weight: 500; }
 
+.nowrap { white-space: nowrap; }
 .hero-lead {
   margin-top: 22px;
   max-width: 500px;
@@ -1539,8 +1540,8 @@ input[type="range"]#feeRange::-moz-range-progress {
   width: 360px;
   height: 360px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 216, 77, .24) 0%, rgba(255, 216, 77, 0) 68%);
-  filter: blur(8px);
+  background: radial-gradient(circle, rgba(255, 216, 77, .17) 0%, rgba(255, 216, 77, 0) 68%);
+  filter: blur(14px);
 }
 .coverage-tag {
   display: inline-flex;
@@ -1599,10 +1600,10 @@ input[type="range"]#feeRange::-moz-range-progress {
 
 .coverage-map {
   position: absolute;
-  right: -24px;
-  bottom: -16px;
-  width: 54%;
-  max-width: 460px;
+  right: 16px;
+  bottom: -18px;
+  width: 48%;
+  max-width: 430px;
   opacity: .95;
   pointer-events: none;
   z-index: 0;
@@ -1712,8 +1713,8 @@ input[type="range"]#feeRange::-moz-range-progress {
   width: 620px;
   height: 620px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 216, 77, .3) 0%, rgba(255, 216, 77, 0) 66%);
-  filter: blur(14px);
+  background: radial-gradient(circle, rgba(255, 216, 77, .2) 0%, rgba(255, 216, 77, 0) 66%);
+  filter: blur(30px);
 }
 .cta-banner::before {
   content: "";
@@ -1874,7 +1875,7 @@ input[type="range"]#feeRange::-moz-range-progress {
   .faq { margin-top: 84px; padding-top: 60px; }
 
   .coverage-grid { grid-template-columns: 1fr; max-width: 700px; margin-inline: auto; }
-  .coverage-map { width: 46%; }
+  .coverage-map { width: 44%; right: 14px; }
 
   .section { padding: 100px 0; }
   .safety { padding: 100px 0 96px; }
@@ -1959,7 +1960,7 @@ input[type="range"]#feeRange::-moz-range-progress {
 
   .coverage-main { padding: 32px 24px 34px; border-radius: 26px; min-height: 0; }
   .coverage-main > p { font-size: .94rem; }
-  .coverage-map { width: 74%; opacity: .3; right: -30px; bottom: -6px; }
+  .coverage-map { width: 66%; opacity: .28; right: 4px; bottom: -8px; }
   .coverage-side { gap: 16px; }
   .pro-card { padding: 28px 24px 26px; border-radius: 26px; }
   .pro-price strong { font-size: 1.9rem; }
