@@ -572,6 +572,7 @@ html.js .reveal[data-delay="6"] { transition-delay: .48s; }
 }
 .value-card {
   position: relative;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   padding: 36px 32px 30px;
@@ -652,7 +653,7 @@ html.js .reveal[data-delay="6"] { transition-delay: .48s; }
   align-items: center;
 }
 
-.vs-route { gap: 6px; }
+.vs-route { gap: 6px; min-width: 0; }
 .vs-node {
   font-size: .76rem;
   font-weight: 700;
@@ -1960,7 +1961,7 @@ input[type="range"]#feeRange::-moz-range-progress {
 
   .coverage-main { padding: 32px 24px 34px; border-radius: 26px; min-height: 0; }
   .coverage-main > p { font-size: .94rem; }
-  .coverage-map { width: 66%; opacity: .28; right: 4px; bottom: -8px; }
+  .coverage-map { width: 66%; opacity: .28; right: 12px; bottom: -8px; }
   .coverage-side { gap: 16px; }
   .pro-card { padding: 28px 24px 26px; border-radius: 26px; }
   .pro-price strong { font-size: 1.9rem; }
@@ -1992,6 +1993,22 @@ input[type="range"]#feeRange::-moz-range-progress {
   .float-tag small { display: none; }
   .receipt-picker { flex-direction: column; align-items: flex-start; gap: 4px; }
   .battery-head > strong { font-size: .82rem; }
+}
+
+@media (max-width: 360px) {
+  .value-card { padding: 26px 20px 24px; }
+  .value-visual { padding: 0 10px; }
+  .vs-route { gap: 4px; }
+  .vs-node { font-size: .7rem; padding: 4px 7px; }
+  .vs-line { min-width: 4px; }
+  .vs-pin { gap: 10px; }
+  .vs-code { gap: 6px; }
+  .code-cells { gap: 4px; }
+  .code-cells i { width: 20px; height: 28px; }
+  .header-inner { gap: 8px; }
+  .brand-name { font-size: 1.2rem; }
+  .header-cta { padding: 9px 10px; font-size: .78rem; }
+  .menu-toggle { width: 40px; height: 40px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
